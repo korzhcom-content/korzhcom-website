@@ -195,6 +195,17 @@
 #/newspiper*			/discontinued?project-name=newspiper   200!
 
 
+# EasyQuery.NET API reference: types removed or moved in EasyQuery.NET 7.5.1 / EasyData 1.7.0
+/easyquery/docs/api-reference/easydata-core/easydata-services-namespace/containernotfoundexception-class	/easyquery/docs/api-reference/easydata-core/easydata-namespace/containernotfoundexception-class
+/easyquery/docs/api-reference/easydata-core/easydata-services-namespace/easydatamanagerexception-class	/easyquery/docs/api-reference/easydata-core/easydata-namespace/easydatamanagerexception-class
+/easyquery/docs/api-reference/easydata-core/easydata-services-namespace/entitynotfoundexception-class	/easyquery/docs/api-reference/easydata-core/easydata-namespace/recordnotfoundexception-class
+/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/sortdirection-enum	/easyquery/docs/api-reference/easydata-core/easydata-namespace/sortdirection-enum
+/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbutils-class	/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/sqlutils-class
+/easyquery/docs/api-reference/korzh-easyquery-sqlservergate/korzh-easyquery-dbgates-namespace/sqlclientgate-class	/easyquery/docs/api-reference/korzh-easyquery-sqlservergate/korzh-easyquery-dbgates-namespace/sqlservergate-class
+/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/totalscontainer-totalscontainerbuilder-class	/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-services-namespace/aggregatescontainerbuilder-class
+/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/totalsoptions-class	/easyquery/docs/api-reference/easydata-core/easydata-aggregation-namespace/aggregationsettings-class
+/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/totalsoptions-coloptions-class	/easyquery/docs/api-reference/easydata-core/easydata-aggregation-namespace/aggregationsettings-class
+
 /images/*							/assets/images/:splat
 /easyquery/docs                     /easyquery/docs/introduction  302!
 /easyquery/docs/*                   https://easyquerynet-docs-astro.netlify.app/easyquery/docs/:splat/  200!
