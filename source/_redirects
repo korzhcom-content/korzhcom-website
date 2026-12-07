@@ -30,140 +30,140 @@
 
 /ersk*	/easy-report-starter-kit/:splat
 
-/easyquery/release-notes*	/easyquery/docs/release-notes/:splat
-/easyquery/docs/tutorials/common-queries	/easyquery/docs/tutorials/common-sql-queries
-/easyquery/docs/version-5-0	/easyquery/docs/getting-started/version-5-x
-/easyquery/docs/how-to/add-new-operator-in-model	/easyquery/docs/tutorials/add-new-operator-in-model
-/easyquery/docs/developer-guide/how-it-works	/easyquery/docs/fundamentals/how-it-works
-/easyquery/docs/tutorials/how-to-set-up-javascript-widgets-mvc-version	/easyquery/docs/tutorials/javascript-widgets-settings-formats
-/easyquery/docs/how-to/add-columns-and-conditions-by-code	/easyquery/docs/how-to/add-columns-conditions-with-code
-/easyquery/docs/fundamentals/what-is-easyquery	/easyquery/docs/introduction
-/easyquery/javascript/docs/getting-started-query-builder-php	/easyquery/javascript/docs/getting-started/query-builder-php
-/news/easyquery-version-*	/easyquery/docs/changelog
-/easyquery/docs/fundamentals/about-data-model	/easyquery/docs/fundamentals/data-model
-/easyquery/docs/getting-started/asp-net-webforms	/easyquery/docs/getting-started/asp-net-4-mvc-or-webforms
-/easyquery/docs/how-to/customizing-query-format*	/easyquery/docs/how-to/customizing-sql-query-formats
-/easyquery/docs/tutorials/building-dynamic-queries-with-easyquery-and-entity-framework	/easyquery/docs/tutorials/dynamic-queries-ui-aspnet-core-entity-framework
-/easyquery/docs/javascript/javascript-query-builder-with-nodejs	/easyquery/javascript/docs/getting-started/javascript-query-builder-with-nodejs
-/easyquery/usecase/easyquery-entity-framework-entity-SQL	/easyquery/docs/use-cases/building-dynamic-queries-with-easyquery-and-entity-framework
-/easyquery/changelog-*	/easyquery/docs/changelog
-/easyquery/docs/getting-started/version-5-x	/easyquery/docs/getting-started/asp-net-core
-/easyquery/docs/javascript/query-builder-php	/easyquery/javascript/docs/getting-started/query-builder-php
-/easyquery/docs/developer-guide*	/easyquery/docs/fundamentals/:splat
-/easyquery/docs/use-cases/building-dynamic-queries-with-easyquery-and-entity-framework	/easyquery/docs/tutorials/building-dynamic-queries-with-easyquery-and-entity-framework
-/easyquery/changelog-js	/easyquery/javascript/docs/changelog
-/easyquery/docs/how-to/add-virtual-attribute-in-model	/easyquery/docs/tutorials/add-virtual-attribute-in-model
-/easyquery/docs/getting-started/new-data-model	/easyquery/docs/getting-started/working-with-data-model
-/easyquery/docs/getting-started/asp-net-mvc	/easyquery/docs/getting-started/asp-net-4-mvc-or-webforms
+/easyquery/release-notes*	https://docs.korzh.com/easyquery-net/release-notes/:splat
+/easyquery/docs/tutorials/common-queries	https://docs.korzh.com/easyquery-net/tutorials/common-sql-queries
+/easyquery/docs/version-5-0	https://docs.korzh.com/easyquery-net/getting-started/asp-net-core
+/easyquery/docs/how-to/add-new-operator-in-model	https://docs.korzh.com/easyquery-net/tutorials/add-new-operator-in-model
+/easyquery/docs/developer-guide/how-it-works	https://docs.korzh.com/easyquery-net/fundamentals/how-it-works
+/easyquery/docs/tutorials/how-to-set-up-javascript-widgets-mvc-version	https://docs.korzh.com/easyquery-net/tutorials/version-3-x-tutorials/javascript-widgets-settings-formats
+/easyquery/docs/how-to/add-columns-and-conditions-by-code	https://docs.korzh.com/easyquery-net/how-to/add-columns-conditions-with-code
+/easyquery/docs/fundamentals/what-is-easyquery	https://docs.korzh.com/easyquery-net/introduction
+/easyquery/javascript/docs/getting-started-query-builder-php	https://docs.korzh.com/easyquery-js/getting-started/query-builder-php
+/news/easyquery-version-*	https://docs.korzh.com/easyquery-net/release-notes/changelog
+/easyquery/docs/fundamentals/about-data-model	https://docs.korzh.com/easyquery-net/fundamentals/data-model
+/easyquery/docs/getting-started/asp-net-webforms	https://docs.korzh.com/easyquery-net/getting-started/asp-net-4-mvc-or-webforms
+/easyquery/docs/how-to/customizing-query-format*	https://docs.korzh.com/easyquery-net/how-to/customizing-sql-query-formats
+/easyquery/docs/tutorials/building-dynamic-queries-with-easyquery-and-entity-framework	https://docs.korzh.com/easyquery-net/getting-started/asp-net-core/dynamic-queries-ui-aspnet-core-entity-framework
+/easyquery/docs/javascript/javascript-query-builder-with-nodejs	https://docs.korzh.com/easyquery-js/getting-started/javascript-query-builder-with-nodejs
+/easyquery/usecase/easyquery-entity-framework-entity-SQL	https://docs.korzh.com/easyquery-net/getting-started/asp-net-core/dynamic-queries-ui-aspnet-core-entity-framework
+/easyquery/changelog-*	https://docs.korzh.com/easyquery-net/release-notes/changelog
+/easyquery/docs/getting-started/version-5-x	https://docs.korzh.com/easyquery-net/getting-started/asp-net-core
+/easyquery/docs/javascript/query-builder-php	https://docs.korzh.com/easyquery-js/getting-started/query-builder-php
+/easyquery/docs/developer-guide*	https://docs.korzh.com/easyquery-net/fundamentals/:splat
+/easyquery/docs/use-cases/building-dynamic-queries-with-easyquery-and-entity-framework	https://docs.korzh.com/easyquery-net/getting-started/asp-net-core/dynamic-queries-ui-aspnet-core-entity-framework
+/easyquery/changelog-js	https://docs.korzh.com/easyquery-js/changelog
+/easyquery/docs/how-to/add-virtual-attribute-in-model	https://docs.korzh.com/easyquery-net/tutorials/add-virtual-attribute-in-model
+/easyquery/docs/getting-started/new-data-model	https://docs.korzh.com/easyquery-net/tutorials/working-with-data-model
+/easyquery/docs/getting-started/asp-net-mvc	https://docs.korzh.com/easyquery-net/getting-started/asp-net-4-mvc-or-webforms
 /easyquery/LICENSE.txt	/easyquery/eula.txt
-/easyquery/docs/common-queries/gridview-filtering-with-easyquery-aspnet-webforms	/easyquery/docs/use-cases/gridview-filtering-with-easyquery-aspnet-webforms
-/easyquery/docs/javascript*	/easyquery/javascript/docs/getting-started/:splat
-/easyquery/docs/javascript-query-builder-php	/easyquery/javascript/docs/getting-started/query-builder-php
-/easyquery/docs/how-to/add-columns-by-code	/easyquery/docs/how-to/add-columns-and-conditions-by-code
-/easyquery/javascript/docs/getting-started	/easyquery/javascript/docs/introduction
-/easyquery/javascript/docs/api-reference	/easyquery/javascript/docs/api-reference-7x
-/easyquery/docs/common-queries/*	/easyquery/docs/tutorials/:splat
-/easyquery/docs/tutorials/net-core-version-5-x	/easyquery/docs/how-to/version-5-x
-/easyquery/docs/common-queries/sub-query	/easyquery/docs/query-with-a-subquery
-/easyquery/docs/use-cases	/easyquery/docs/how-to
+/easyquery/docs/common-queries/gridview-filtering-with-easyquery-aspnet-webforms	https://docs.korzh.com/easyquery-net/tutorials/version-3-x-tutorials/gridview-filtering-with-easyquery-aspnet-webforms
+/easyquery/docs/javascript*	https://docs.korzh.com/easyquery-js/getting-started/:splat
+/easyquery/docs/javascript-query-builder-php	https://docs.korzh.com/easyquery-js/getting-started/query-builder-php
+/easyquery/docs/how-to/add-columns-by-code	https://docs.korzh.com/easyquery-net/how-to/add-columns-conditions-with-code
+/easyquery/javascript/docs/getting-started	https://docs.korzh.com/easyquery-js/introduction
+/easyquery/javascript/docs/api-reference	https://docs.korzh.com/easyquery-js/api/
+/easyquery/docs/common-queries/*	https://docs.korzh.com/easyquery-net/tutorials/:splat
+/easyquery/docs/tutorials/net-core-version-5-x	https://docs.korzh.com/easyquery-net/how-to/version-5-x
+/easyquery/docs/common-queries/sub-query	https://docs.korzh.com/easyquery-net/tutorials/common-sql-queries/query-with-a-subquery
+/easyquery/docs/use-cases	https://docs.korzh.com/easyquery-net/how-to
 /get-start p=dme install=:install   /data-model-editor/get-start?install=:install
 /get-start p=sq install=:install   /simple-query/get-start?install=:install
 
 # Redierects for old articles placed in the wrong sections
-/easyquery/docs/tutorials/dynamic-queries-with-easyquery-and-entity-framework	/easyquery/docs/tutorials/version-3-x-tutorials/dynamic-queries-with-easyquery-and-entity-framework
-/easyquery/docs/tutorials/aggregate-data	/easyquery/docs/tutorials/common-sql-queries/aggregate-data
-/easyquery/docs/tutorials/query-with-or-operators	/easyquery/docs/tutorials/common-sql-queries/query-with-or-operators
-/easyquery/docs/api-reference-4x	/easyquery/docs/api-reference-previous-versions/api-reference-4x
-/easyquery/docs/release-notes/version-3.9.0	/easyquery/docs/release-notes/version-3-x/version-3.9.0
-/easyquery/docs/getting-started/sample-mvc-entity-framework-new-dbcontext	/easyquery/docs/getting-started/version-3-x/sample-mvc-entity-framework-new-dbcontext
-/easyquery/docs/tutorials/javascript-widgets-settings-formats-webforms	/easyquery/docs/tutorials/version-3-x-tutorials/javascript-widgets-settings-formats-webforms
-/easyquery/docs/how-to/mvc-save-load-query-database	/easyquery/docs/how-to/obsolete-tutorials/mvc-save-load-query-database
-/easyquery/docs/use-cases/gridview-filtering-with-easyquery-aspnet-webforms	/easyquery/docs/tutorials/version-3-x-tutorials/gridview-filtering-with-easyquery-aspnet-webforms
-/easyquery/docs/release-notes/version-3.7.0	/easyquery/docs/release-notes/version-3-x/version-3.7.0
-/easyquery/docs/release-notes/version-3.0.0	/easyquery/docs/release-notes/version-3-x/version-3.0.0
-/easyquery/docs/release-notes/version-4.1.0	/easyquery/docs/release-notes/version-4-x/version-4.1.0
-/easyquery/docs/getting-started/asp-net-core-v4	/easyquery/docs/getting-started/version-4-x-obsolete/asp-net-core-v4
-/easyquery/docs/release-notes/version-3.10.0	/easyquery/docs/release-notes/version-3-x/version-3.10.0
-/easyquery/docs/release-notes/version-3.5.0	/easyquery/docs/release-notes/version-3-x/version-3.5.0
-/easyquery/docs/how-to/adhoc-reporting-in-your-webapp	/easyquery/docs/tutorials/adhoc-reporting-in-your-webapp
-/easyquery/docs/tutorials/query-over-one-table	/easyquery/docs/tutorials/common-sql-queries/query-over-one-table
-/easyquery/docs/release-notes/upgrade-from-3.x-to-4.0	/easyquery/docs/upgrade-instructions/upgrade-from-3.x-to-4.0
-/easyquery/docs/upgrade-instructions	/easyquery/docs/release-notes/upgrade-instructions
-/easyquery/docs/how-to/dynamically-populating-list-webforms	/easyquery/docs/how-to/obsolete-tutorials/dynamically-populating-list-webforms
-/easyquery/docs/version-3-x/getting-started/asp-net-webforms	/easyquery/docs/getting-started/version-3-x/asp-net-webforms
-/easyquery/docs/release-notes/version-3.8.0	/easyquery/docs/release-notes/version-3-x/version-3.8.0
-/easyquery/docs/release-notes/version-3.6.0	/easyquery/docs/release-notes/version-3-x/version-3.6.0
-/easyquery/docs/release-notes/upgrade-from-2.x-to-3.0	/easyquery/docs/upgrade-instructions/upgrade-from-2.x-to-3.0
-/easyquery/docs/use-cases/dynamic-php-query-builder-with-easyquery	/easyquery/docs/tutorials/version-3-x-tutorials/dynamic-php-query-builder-with-easyquery
-/easyquery/docs/tutorials/query-with-table-joins	/easyquery/docs/tutorials/common-sql-queries/query-with-table-joins
-/easyquery/docs/test-section2	/easyquery/docs/api-reference-4x/korzh-utils-namespace/test-section2
-/easyquery/docs/how-to/build-data-model-by-code	/easyquery/docs/how-to/obsolete-tutorials/build-data-model-by-code
-/easyquery/docs/tutorials/query-builder-ui-localization	/easyquery/docs/tutorials/version-3-x-tutorials/query-builder-ui-localization
-/easyquery/docs/tutorials/javascript-widgets-settings-formats	/easyquery/docs/tutorials/version-3-x-tutorials/javascript-widgets-settings-formats
-/easyquery/docs/use-cases/advanced-search-scaffold-nuget	/easyquery/docs/tutorials/version-3-x-tutorials/advanced-search-scaffold-nuget
-/easyquery/docs/how-to/anti-forgery-token	/easyquery/docs/how-to/obsolete-tutorials/anti-forgery-token
-/easyquery/docs/release-notes/version-3.4.0	/easyquery/docs/release-notes/version-3-x/version-3.4.0
-/easyquery/docs/getting-started/working-with-data-model	/easyquery/docs/tutorials/working-with-data-model
-/easyquery/docs/how-to/dynamic-populating-value-list-winforms-wpf	/easyquery/docs/how-to/version-5-x/dynamic-populating-value-list-winforms-wpf
-/easyquery/docs/release-notes/version-4.0	/easyquery/docs/release-notes/version-4-x/version-4.0
-/easyquery/docs/getting-started/sample-webforms-change-to-mssql	/easyquery/docs/getting-started/version-3-x/sample-webforms-change-to-mssql
-/easyquery/docs/release-notes/version-4.2.0	/easyquery/docs/release-notes/version-4-x/version-4.2.0
-/easyquery/docs/tutorials/dynamic-queries-ui-aspnet-core-entity-framework	/easyquery/docs/getting-started/asp-net-core/dynamic-queries-ui-aspnet-core-entity-framework
-/easyquery/docs/release-notes/version-5-1	/easyquery/docs/release-notes/version-5-x/version-5-1
-/easyquery/docs/release-notes/version-4-3-1	/easyquery/docs/release-notes/version-4-x/version-4-3-1
-/easyquery/docs/release-notes/upgrade-from-4-x-to-5-0	/easyquery/docs/upgrade-instructions/upgrade-from-4-x-to-5-0
-/easyquery/docs/getting-started/aspnet-core-react	/easyquery/docs/getting-started/asp-net-core/aspnet-core-react
-/easyquery/docs/release-notes/version-4-4-2	/easyquery/docs/release-notes/version-4-x/version-4-4-2
-/easyquery/docs/how-to/easyquery-middleware-non-authenticated-users	/easyquery/docs/how-to/version-5-x/easyquery-middleware-non-authenticated-users
-/easyquery/docs/how-to/create-data-model-dynamically-with-code	/easyquery/docs/how-to/version-5-x/create-data-model-dynamically-with-code
-/easyquery/docs/getting-started/aspnet-core-vue	/easyquery/docs/getting-started/asp-net-core/aspnet-core-vue
-/easyquery/docs/release-notes/version-5-2	/easyquery/docs/release-notes/version-5-x/version-5-2
-/easyquery/docs/how-to/store-queries-in-a-database	/easyquery/docs/how-to/version-5-x/store-queries-in-a-database
-/easyquery/docs/release-notes/easyquery-net-5-4-1-easyquery-js-6-1-0	/easyquery/docs/release-notes/version-5-x/easyquery-net-5-4-1-easyquery-js-6-1-0
-/easyquery/docs/changelog	/easyquery/docs/release-notes/changelog
-/easyquery/docs/getting-started/aspnet-core-angular	/easyquery/docs/getting-started/asp-net-core/aspnet-core-angular
-/easyquery/docs/release-notes/version-5-3	/easyquery/docs/release-notes/version-5-x/version-5-3
-/easyquery/docs/getting-started/aspnet-core-razor	/easyquery/docs/getting-started/asp-net-core/aspnet-core-razor
-/easyquery/docs/api-reference-5x	/easyquery/docs/api-reference-previous-versions/api-reference-5x
-/easyquery/docs/release-notes/version-4-4-0	/easyquery/docs/release-notes/version-4-x/version-4-4-0
-/easyquery/docs/tutorials/data-model-creation-loading	/easyquery/docs/tutorials/version-3-x-tutorials/data-model-creation-loading
-/easyquery/docs/how-to/processing-custom-value-editors-in-easyquery-js	/easyquery/docs/how-to/version-5-x/processing-custom-value-editors-in-easyquery-js
-/easyquery/docs/upgrade-instructions/net-framework-3-x-to-5-x-/asp-net-mvc-webforms	/easyquery/docs/upgrade-instructions/net4-editions-from-3-x-to-5-x/asp-net-mvc-webforms
-/easyquery/docs/release-notes/version-5-0	/easyquery/docs/release-notes/version-5-x/version-5-0
-/easyquery/docs/release-notes/version-4-4-1	/easyquery/docs/release-notes/version-4-x/version-4-4-1
-/easyquery/docs/upgrade-instructions-5-0-to-5-1	/easyquery/docs/hidden/upgrade-instructions-5-0-to-5-1
-/easyquery/docs/getting-started/silverlight	/easyquery/docs/getting-started/version-3-x/silverlight
-/easyquery/docs/getting-started/sample-webforms-javascript-webservice	/easyquery/docs/getting-started/version-3-x/sample-webforms-javascript-webservice
-/easyquery/docs/query-with-a-subquery	/easyquery/docs/tutorials/common-sql-queries/query-with-a-subquery
-/easyquery/docs/tutorials/version-3-x/javascript-widgets-localization	/easyquery/docs/tutorials/version-3-x-tutorials/javascript-widgets-localization
-/easyquery/docs/getting-started/from-sample-to-your-own-project/connect-to-your-database	/easyquery/docs/getting-started/from-sample-to-your-own-project#connect-the-sample-to-your-database
-/easyquery/docs/getting-started/from-sample-to-your-own-project/copying-the-easyquerys-code-from-sample-to-your-project	/easyquery/docs/getting-started/from-sample-to-your-own-project#copy-the-easyquery-code-to-your-project
+/easyquery/docs/tutorials/dynamic-queries-with-easyquery-and-entity-framework	https://docs.korzh.com/easyquery-net/tutorials/version-3-x-tutorials/dynamic-queries-with-easyquery-and-entity-framework
+/easyquery/docs/tutorials/aggregate-data	https://docs.korzh.com/easyquery-net/tutorials/common-sql-queries/aggregate-data
+/easyquery/docs/tutorials/query-with-or-operators	https://docs.korzh.com/easyquery-net/tutorials/common-sql-queries/query-with-or-operators
+/easyquery/docs/api-reference-4x	https://docs.korzh.com/easyquery-net/api-reference-previous-versions/api-reference-4x
+/easyquery/docs/release-notes/version-3.9.0	https://docs.korzh.com/easyquery-net/release-notes/version-3-x/version-3.9.0
+/easyquery/docs/getting-started/sample-mvc-entity-framework-new-dbcontext	https://docs.korzh.com/easyquery-net/getting-started/version-3-x/sample-mvc-entity-framework-new-dbcontext
+/easyquery/docs/tutorials/javascript-widgets-settings-formats-webforms	https://docs.korzh.com/easyquery-net/tutorials/version-3-x-tutorials/javascript-widgets-settings-formats-webforms
+/easyquery/docs/how-to/mvc-save-load-query-database	https://docs.korzh.com/easyquery-net/how-to/obsolete-tutorials/mvc-save-load-query-database
+/easyquery/docs/use-cases/gridview-filtering-with-easyquery-aspnet-webforms	https://docs.korzh.com/easyquery-net/tutorials/version-3-x-tutorials/gridview-filtering-with-easyquery-aspnet-webforms
+/easyquery/docs/release-notes/version-3.7.0	https://docs.korzh.com/easyquery-net/release-notes/version-3-x/version-3.7.0
+/easyquery/docs/release-notes/version-3.0.0	https://docs.korzh.com/easyquery-net/release-notes/version-3-x/version-3.0.0
+/easyquery/docs/release-notes/version-4.1.0	https://docs.korzh.com/easyquery-net/release-notes/version-4-x/version-4.1.0
+/easyquery/docs/getting-started/asp-net-core-v4	https://docs.korzh.com/easyquery-net/getting-started/version-4-x-obsolete/asp-net-core-v4
+/easyquery/docs/release-notes/version-3.10.0	https://docs.korzh.com/easyquery-net/release-notes/version-3-x/version-3.10.0
+/easyquery/docs/release-notes/version-3.5.0	https://docs.korzh.com/easyquery-net/release-notes/version-3-x/version-3.5.0
+/easyquery/docs/how-to/adhoc-reporting-in-your-webapp	https://docs.korzh.com/easyquery-net/tutorials/adhoc-reporting-in-your-webapp
+/easyquery/docs/tutorials/query-over-one-table	https://docs.korzh.com/easyquery-net/tutorials/common-sql-queries/query-over-one-table
+/easyquery/docs/release-notes/upgrade-from-3.x-to-4.0	https://docs.korzh.com/easyquery-net/upgrade-instructions/upgrade-from-3.x-to-4.0
+/easyquery/docs/upgrade-instructions	https://docs.korzh.com/easyquery-net/release-notes/upgrade-instructions
+/easyquery/docs/how-to/dynamically-populating-list-webforms	https://docs.korzh.com/easyquery-net/how-to/obsolete-tutorials/dynamically-populating-list-webforms
+/easyquery/docs/version-3-x/getting-started/asp-net-webforms	https://docs.korzh.com/easyquery-net/getting-started/version-3-x/asp-net-webforms
+/easyquery/docs/release-notes/version-3.8.0	https://docs.korzh.com/easyquery-net/release-notes/version-3-x/version-3.8.0
+/easyquery/docs/release-notes/version-3.6.0	https://docs.korzh.com/easyquery-net/release-notes/version-3-x/version-3.6.0
+/easyquery/docs/release-notes/upgrade-from-2.x-to-3.0	https://docs.korzh.com/easyquery-net/upgrade-instructions/upgrade-from-2.x-to-3.0
+/easyquery/docs/use-cases/dynamic-php-query-builder-with-easyquery	https://docs.korzh.com/easyquery-net/tutorials/version-3-x-tutorials/dynamic-php-query-builder-with-easyquery
+/easyquery/docs/tutorials/query-with-table-joins	https://docs.korzh.com/easyquery-net/tutorials/common-sql-queries/query-with-table-joins
+/easyquery/docs/test-section2	https://docs.korzh.com/easyquery-net/api-reference-4x/korzh-utils-namespace/test-section2
+/easyquery/docs/how-to/build-data-model-by-code	https://docs.korzh.com/easyquery-net/how-to/obsolete-tutorials/build-data-model-by-code
+/easyquery/docs/tutorials/query-builder-ui-localization	https://docs.korzh.com/easyquery-net/tutorials/version-3-x-tutorials/query-builder-ui-localization
+/easyquery/docs/tutorials/javascript-widgets-settings-formats	https://docs.korzh.com/easyquery-net/tutorials/version-3-x-tutorials/javascript-widgets-settings-formats
+/easyquery/docs/use-cases/advanced-search-scaffold-nuget	https://docs.korzh.com/easyquery-net/tutorials/version-3-x-tutorials/advanced-search-scaffold-nuget
+/easyquery/docs/how-to/anti-forgery-token	https://docs.korzh.com/easyquery-net/how-to/obsolete-tutorials/anti-forgery-token
+/easyquery/docs/release-notes/version-3.4.0	https://docs.korzh.com/easyquery-net/release-notes/version-3-x/version-3.4.0
+/easyquery/docs/getting-started/working-with-data-model	https://docs.korzh.com/easyquery-net/tutorials/working-with-data-model
+/easyquery/docs/how-to/dynamic-populating-value-list-winforms-wpf	https://docs.korzh.com/easyquery-net/how-to/version-5-x/dynamic-populating-value-list-winforms-wpf
+/easyquery/docs/release-notes/version-4.0	https://docs.korzh.com/easyquery-net/release-notes/version-4-x/version-4.0
+/easyquery/docs/getting-started/sample-webforms-change-to-mssql	https://docs.korzh.com/easyquery-net/getting-started/version-3-x/sample-webforms-change-to-mssql
+/easyquery/docs/release-notes/version-4.2.0	https://docs.korzh.com/easyquery-net/release-notes/version-4-x/version-4.2.0
+/easyquery/docs/tutorials/dynamic-queries-ui-aspnet-core-entity-framework	https://docs.korzh.com/easyquery-net/getting-started/asp-net-core/dynamic-queries-ui-aspnet-core-entity-framework
+/easyquery/docs/release-notes/version-5-1	https://docs.korzh.com/easyquery-net/release-notes/version-5-x/version-5-1
+/easyquery/docs/release-notes/version-4-3-1	https://docs.korzh.com/easyquery-net/release-notes/version-4-x/version-4-3-1
+/easyquery/docs/release-notes/upgrade-from-4-x-to-5-0	https://docs.korzh.com/easyquery-net/upgrade-instructions/upgrade-from-4-x-to-5-0
+/easyquery/docs/getting-started/aspnet-core-react	https://docs.korzh.com/easyquery-net/getting-started/asp-net-core/aspnet-core-react
+/easyquery/docs/release-notes/version-4-4-2	https://docs.korzh.com/easyquery-net/release-notes/version-4-x/version-4-4-2
+/easyquery/docs/how-to/easyquery-middleware-non-authenticated-users	https://docs.korzh.com/easyquery-net/how-to/version-5-x/easyquery-middleware-non-authenticated-users
+/easyquery/docs/how-to/create-data-model-dynamically-with-code	https://docs.korzh.com/easyquery-net/how-to/version-5-x/create-data-model-dynamically-with-code
+/easyquery/docs/getting-started/aspnet-core-vue	https://docs.korzh.com/easyquery-net/getting-started/asp-net-core/aspnet-core-vue
+/easyquery/docs/release-notes/version-5-2	https://docs.korzh.com/easyquery-net/release-notes/version-5-x/version-5-2
+/easyquery/docs/how-to/store-queries-in-a-database	https://docs.korzh.com/easyquery-net/how-to/version-5-x/store-queries-in-a-database
+/easyquery/docs/release-notes/easyquery-net-5-4-1-easyquery-js-6-1-0	https://docs.korzh.com/easyquery-net/release-notes/version-5-x/easyquery-net-5-4-1-easyquery-js-6-1-0
+/easyquery/docs/changelog	https://docs.korzh.com/easyquery-net/release-notes/changelog
+/easyquery/docs/getting-started/aspnet-core-angular	https://docs.korzh.com/easyquery-net/getting-started/asp-net-core/aspnet-core-angular
+/easyquery/docs/release-notes/version-5-3	https://docs.korzh.com/easyquery-net/release-notes/version-5-x/version-5-3
+/easyquery/docs/getting-started/aspnet-core-razor	https://docs.korzh.com/easyquery-net/getting-started/asp-net-core/aspnet-core-razor
+/easyquery/docs/api-reference-5x	https://docs.korzh.com/easyquery-net/api-reference-previous-versions/api-reference-5x
+/easyquery/docs/release-notes/version-4-4-0	https://docs.korzh.com/easyquery-net/release-notes/version-4-x/version-4-4-0
+/easyquery/docs/tutorials/data-model-creation-loading	https://docs.korzh.com/easyquery-net/tutorials/version-3-x-tutorials/data-model-creation-loading
+/easyquery/docs/how-to/processing-custom-value-editors-in-easyquery-js	https://docs.korzh.com/easyquery-net/how-to/version-5-x/processing-custom-value-editors-in-easyquery-js
+/easyquery/docs/upgrade-instructions/net-framework-3-x-to-5-x-/asp-net-mvc-webforms	https://docs.korzh.com/easyquery-net/upgrade-instructions/net4-editions-from-3-x-to-5-x/asp-net-mvc-webforms
+/easyquery/docs/release-notes/version-5-0	https://docs.korzh.com/easyquery-net/release-notes/version-5-x/version-5-0
+/easyquery/docs/release-notes/version-4-4-1	https://docs.korzh.com/easyquery-net/release-notes/version-4-x/version-4-4-1
+/easyquery/docs/upgrade-instructions-5-0-to-5-1	https://docs.korzh.com/easyquery-net/hidden/upgrade-instructions-5-0-to-5-1
+/easyquery/docs/getting-started/silverlight	https://docs.korzh.com/easyquery-net/getting-started/version-3-x/silverlight
+/easyquery/docs/getting-started/sample-webforms-javascript-webservice	https://docs.korzh.com/easyquery-net/getting-started/version-3-x/sample-webforms-javascript-webservice
+/easyquery/docs/query-with-a-subquery	https://docs.korzh.com/easyquery-net/tutorials/common-sql-queries/query-with-a-subquery
+/easyquery/docs/tutorials/version-3-x/javascript-widgets-localization	https://docs.korzh.com/easyquery-net/tutorials/version-3-x-tutorials/javascript-widgets-localization
+/easyquery/docs/getting-started/from-sample-to-your-own-project/connect-to-your-database	https://docs.korzh.com/easyquery-net/getting-started/from-sample-to-your-own-project#connect-the-sample-to-your-database
+/easyquery/docs/getting-started/from-sample-to-your-own-project/copying-the-easyquerys-code-from-sample-to-your-project	https://docs.korzh.com/easyquery-net/getting-started/from-sample-to-your-own-project#copy-the-easyquery-code-to-your-project
 
 # Redierects for old articles placed in the wrong sections
-/easyquery/javascript/docs/api-reference-4-x	/easyquery/javascript/docs/api-reference-old/api-reference-4-x
-/easyquery/javascript/docs/api-reference-7x/@easyquery/ui-package	/easyquery/javascript/docs/api-reference-7x/ui-package
-/easyquery/javascript/docs/replacing-datepicker-widget	/easyquery/javascript/docs/tutorials/replacing-datepicker-widget
-/easyquery/javascript/docs/api-reference-6x	/easyquery/javascript/docs/api-reference-old/api-reference-6x
-/easyquery/javascript/docs/api-reference-7x/@easyquery/core-package	/easyquery/javascript/docs/api-reference-7x/core-package
-/easyquery/javascript/docs/api-reference-6x/@easyquery/core-package	/easyquery/javascript/docs/api-reference-6x/core-package
-/easyquery/javascript/docs/api-reference-6x/@easyquery/enterprise-package	/easyquery/javascript/docs/api-reference-6x/enterprise-package
-/easyquery/javascript/docs/api-reference-5-x/@easyquery/ui-package	/easyquery/javascript/docs/api-reference-5-x/ui-package
-/easyquery/javascript/docs/api-reference-6x/@easyquery/locales-package	/easyquery/javascript/docs/api-reference-6x/locales-package
-/easyquery/javascript/docs/api-reference-6x/@easyquery/ui-package	/easyquery/javascript/docs/api-reference-6x/ui-package
-/easyquery/javascript/docs/api-reference-7x/@easyquery/enterprise-package	/easyquery/javascript/docs/api-reference-7x/enterprise-package
-/easyquery/javascript/docs/api-reference-7x/@easydata/core-package	/easyquery/javascript/docs/api-reference-7x/core-package
-/easyquery/javascript/docs/api-reference-5-x/@easyquery/broker-eqs-package	/easyquery/javascript/docs/api-reference-5-x/broker-eqs-package
-/easyquery/javascript/docs/api-reference-5-x	/easyquery/javascript/docs/api-reference-old/api-reference-5-x
-/easyquery/javascript/docs/api-reference-7x/@easyquery/odata-package	/easyquery/javascript/docs/api-reference-7x/odata-package
-/easyquery/javascript/docs/api-reference-5-x/@easyquery/core-package	/easyquery/javascript/docs/api-reference-5-x/core-package
-/easyquery/javascript/docs/api-reference-6x/-easyquery/core-package/variables	/easyquery/javascript/docs/api-reference-6x/@easyquery/core-package/variables
-/easyquery/javascript/docs/api-reference-7x/@easydata/ui-package	/easyquery/javascript/docs/api-reference-7x/ui-package
-/easyquery/javascript/docs/api-reference-5-x/@easyquery/ui-jquery-package	/easyquery/javascript/docs/api-reference-5-x/ui-jquery-package
-/easyquery/javascript/docs/api-reference-6x/@easyquery/odata-package	/easyquery/javascript/docs/api-reference-6x/odata-package
-/easyquery/javascript/docs/api-reference-7x/@easyquery/locales-package	/easyquery/javascript/docs/api-reference-7x/locales-package
+/easyquery/javascript/docs/api-reference-4-x	https://docs.korzh.com/easyquery-js/api-reference-old/api-reference-4-x
+/easyquery/javascript/docs/api-reference-7x/@easyquery/ui-package	https://docs.korzh.com/easyquery-js/api/modules/_easyquery_ui
+/easyquery/javascript/docs/replacing-datepicker-widget	https://docs.korzh.com/easyquery-js/tutorials/replacing-datepicker-widget
+/easyquery/javascript/docs/api-reference-6x	https://docs.korzh.com/easyquery-js/api-reference-old/api-reference-6x
+/easyquery/javascript/docs/api-reference-7x/@easyquery/core-package	https://docs.korzh.com/easyquery-js/api/modules/_easyquery_core
+/easyquery/javascript/docs/api-reference-6x/@easyquery/core-package	https://docs.korzh.com/easyquery-js/api-reference-old/api-reference-6x/core-package
+/easyquery/javascript/docs/api-reference-6x/@easyquery/enterprise-package	https://docs.korzh.com/easyquery-js/api-reference-old/api-reference-6x/enterprise-package
+/easyquery/javascript/docs/api-reference-5-x/@easyquery/ui-package	https://docs.korzh.com/easyquery-js/api-reference-old/api-reference-5-x/ui-package
+/easyquery/javascript/docs/api-reference-6x/@easyquery/locales-package	https://docs.korzh.com/easyquery-js/api-reference-old/api-reference-6x/locales-package
+/easyquery/javascript/docs/api-reference-6x/@easyquery/ui-package	https://docs.korzh.com/easyquery-js/api-reference-old/api-reference-6x/ui-package
+/easyquery/javascript/docs/api-reference-7x/@easyquery/enterprise-package	https://docs.korzh.com/easyquery-js/api/modules/_easyquery_enterprise
+/easyquery/javascript/docs/api-reference-7x/@easydata/core-package	https://docs.korzh.com/easyquery-js/api/modules/_easydata_core
+/easyquery/javascript/docs/api-reference-5-x/@easyquery/broker-eqs-package	https://docs.korzh.com/easyquery-js/api-reference-old/api-reference-5-x/broker-eqs-package
+/easyquery/javascript/docs/api-reference-5-x	https://docs.korzh.com/easyquery-js/api-reference-old/api-reference-5-x
+/easyquery/javascript/docs/api-reference-7x/@easyquery/odata-package	https://docs.korzh.com/easyquery-js/api/modules/_easyquery_odata
+/easyquery/javascript/docs/api-reference-5-x/@easyquery/core-package	https://docs.korzh.com/easyquery-js/api-reference-old/api-reference-5-x/core-package
+/easyquery/javascript/docs/api-reference-6x/-easyquery/core-package/variables	https://docs.korzh.com/easyquery-js/api-reference-old/api-reference-6x/core-package/variables
+/easyquery/javascript/docs/api-reference-7x/@easydata/ui-package	https://docs.korzh.com/easyquery-js/api/modules/_easydata_ui
+/easyquery/javascript/docs/api-reference-5-x/@easyquery/ui-jquery-package	https://docs.korzh.com/easyquery-js/api-reference-old/api-reference-5-x/ui-jquery-package
+/easyquery/javascript/docs/api-reference-6x/@easyquery/odata-package	https://docs.korzh.com/easyquery-js/api-reference-old/api-reference-6x/odata-package
+/easyquery/javascript/docs/api-reference-7x/@easyquery/locales-package	https://docs.korzh.com/easyquery-js/api/modules/_easyquery_locales
 
 
-/easy-report-starter-kit/docs/setting-multi-tenancy /easy-report-starter-kit/docs/tutorials/setting-multi-tenancy
+/easy-report-starter-kit/docs/setting-multi-tenancy https://docs.korzh.com/ersk/tutorials/setting-multi-tenancy
 
 
 
@@ -196,24 +196,27 @@
 
 
 # EasyQuery.NET API reference: types removed or moved in EasyQuery.NET 7.5.1 / EasyData 1.7.0
-/easyquery/docs/api-reference/easydata-core/easydata-services-namespace/containernotfoundexception-class	/easyquery/docs/api-reference/easydata-core/easydata-namespace/containernotfoundexception-class
-/easyquery/docs/api-reference/easydata-core/easydata-services-namespace/easydatamanagerexception-class	/easyquery/docs/api-reference/easydata-core/easydata-namespace/easydatamanagerexception-class
-/easyquery/docs/api-reference/easydata-core/easydata-services-namespace/entitynotfoundexception-class	/easyquery/docs/api-reference/easydata-core/easydata-namespace/recordnotfoundexception-class
-/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/sortdirection-enum	/easyquery/docs/api-reference/easydata-core/easydata-namespace/sortdirection-enum
-/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbutils-class	/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/sqlutils-class
-/easyquery/docs/api-reference/korzh-easyquery-sqlservergate/korzh-easyquery-dbgates-namespace/sqlclientgate-class	/easyquery/docs/api-reference/korzh-easyquery-sqlservergate/korzh-easyquery-dbgates-namespace/sqlservergate-class
-/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/totalscontainer-totalscontainerbuilder-class	/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-services-namespace/aggregatescontainerbuilder-class
-/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/totalsoptions-class	/easyquery/docs/api-reference/easydata-core/easydata-aggregation-namespace/aggregationsettings-class
-/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/totalsoptions-coloptions-class	/easyquery/docs/api-reference/easydata-core/easydata-aggregation-namespace/aggregationsettings-class
+/easyquery/docs/api-reference/easydata-core/easydata-services-namespace/containernotfoundexception-class	https://docs.korzh.com/easyquery-net/api/easydata.containernotfoundexception
+/easyquery/docs/api-reference/easydata-core/easydata-services-namespace/easydatamanagerexception-class	https://docs.korzh.com/easyquery-net/api/easydata.easydatamanagerexception
+/easyquery/docs/api-reference/easydata-core/easydata-services-namespace/entitynotfoundexception-class	https://docs.korzh.com/easyquery-net/api/easydata.recordnotfoundexception
+/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/sortdirection-enum	https://docs.korzh.com/easyquery-net/api/easydata.sortdirection
+/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbutils-class	https://docs.korzh.com/easyquery-net/api/korzh.easyquery.db.sqlutils
+/easyquery/docs/api-reference/korzh-easyquery-sqlservergate/korzh-easyquery-dbgates-namespace/sqlclientgate-class	https://docs.korzh.com/easyquery-net/api/korzh.easyquery.dbgates.sqlservergate
+/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/totalscontainer-totalscontainerbuilder-class	https://docs.korzh.com/easyquery-net/api/korzh.easyquery.services.aggregatescontainerbuilder
+/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/totalsoptions-class	https://docs.korzh.com/easyquery-net/api/easydata.aggregation.aggregationsettings
+/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/totalsoptions-coloptions-class	https://docs.korzh.com/easyquery-net/api/easydata.aggregation.aggregationsettings
 
 /images/*							/assets/images/:splat
-/easyquery/docs                     /easyquery/docs/introduction  302!
-/easyquery/docs/*                   https://easyquerynet-docs-astro.netlify.app/easyquery/docs/:splat/  200!
+# The product docs moved to docs.korzh.com (2026-12): every old docs path goes to the same path under the
+# product's folder there. Old API reference pages are redirected on to the generated API pages by docs.korzh.com
+# itself (repository korzhcom-content/docs-hub). Rules above that point into the docs go straight to the final page.
+/easyquery/docs                     https://docs.korzh.com/easyquery-net/  301!
+/easyquery/docs/*                   https://docs.korzh.com/easyquery-net/:splat  301!
 #/_eqnet_astro/*                     https://easyquerynet-docs-astro.netlify.app/_eqnet_astro/:splat  200!
-/easyquery/javascript/docs          /easyquery/javascript/docs/introduction 302!
-/easyquery/javascript/docs/*        https://easyqueryjs-docs-astro.netlify.app/easyquery/javascript/docs/:splat  200!
-/easy-report-starter-kit/docs       /easy-report-starter-kit/docs/overview  302!
-/easy-report-starter-kit/docs/*     https://ersk-docs-astro.netlify.app/easy-report-starter-kit/docs/:splat  200!
+/easyquery/javascript/docs          https://docs.korzh.com/easyquery-js/  301!
+/easyquery/javascript/docs/*        https://docs.korzh.com/easyquery-js/:splat  301!
+/easy-report-starter-kit/docs       https://docs.korzh.com/ersk/  301!
+/easy-report-starter-kit/docs/*     https://docs.korzh.com/ersk/:splat  301!
 /metroui/docs/*						https://metroui.org.ua/intro.html
 /localizer/docs                     /localizer/docs/getting-started/overview  302!
 /localizer/docs/*                   https://localizer-docs-astro.netlify.app/localizer/docs/:splat/  200!

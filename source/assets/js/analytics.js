@@ -7,9 +7,10 @@
  * the ERSK dialog, and it lives in sessionStorage, so nothing is stored for people who
  * just read the site and nothing survives the browser session.
  *
- * The three documentation sites load this file too, by this path, from their own pages served
- * under korzh.com (tools/analytics.js in easyquery.net-docs, easyquery.js-docs and ersk-docs).
- * Moving or renaming it silently stops the docs being counted: change those along with it.
+ * The three documentation sites load this file too, by this path, from their pages on docs.korzh.com
+ * (tools/analytics.js in easyquery.net-docs, easyquery.js-docs and ersk-docs): the docs-hub site behind
+ * docs.korzh.com proxies /assets/js/analytics.js to this file and /t/* to account.korzh.com, as this site does.
+ * Moving or renaming it silently stops the docs being counted: change those and the hub's _redirects along with it.
  */
 (function () {
     "use strict";
