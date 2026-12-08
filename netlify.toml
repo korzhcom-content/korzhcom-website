@@ -1,4 +1,21 @@
+# Cache headers. Rules must not overlap: Netlify merges the values of every rule that
+# matches a path, so two cache-control rules on one path give a mixed header.
+#
+# Pages and the files whose names don't change get no rule: Netlify's default
+# (public, max-age=0, must-revalidate) makes browsers ask again each time and get a
+# cheap 304 while nothing changed, so a deploy shows at once. A long max-age on them
+# (this file used to set 7 days on everything) keeps visitors on an old page, or on a
+# page whose CSS a deploy has renamed, for days.
+
+# The blog's CSS, scripts and images: Astro puts a content hash in every name, so a
+# changed file gets a new URL and the old one can be kept for good.
 [[headers]]
-  for = "*.*"
+  for = "/blog/assets/*"
   [headers.values]
-	cache-control = "max-age=604800"
+    cache-control = "public, max-age=31536000, immutable"
+
+# The website's images rarely change; a week, as before.
+[[headers]]
+  for = "/assets/images/*"
+  [headers.values]
+    cache-control = "public, max-age=604800"
