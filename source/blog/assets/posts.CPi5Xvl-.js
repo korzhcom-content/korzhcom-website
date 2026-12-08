@@ -113,7 +113,7 @@ class ImmutableDataStore {
    */
   static async fromModule() {
     try {
-      const data = await import('./astro_data-layer-content.CslmNGx3.js');
+      const data = await import('./astro_data-layer-content.CMW5tXfZ.js');
       if (data.default instanceof Map) {
         return ImmutableDataStore.fromMap(data.default);
       }
@@ -187,7 +187,7 @@ function createGetCollection({
     } else if (collection in dataCollectionToEntryMap) {
       type = "data";
     } else if (store.hasCollection(collection)) {
-      const { default: imageAssetMap } = await import('./content-assets.BZIUxfkD.js');
+      const { default: imageAssetMap } = await import('./content-assets.DtiGeg8E.js');
       const result = [];
       for (const rawEntry of store.values(collection)) {
         const data = updateImageReferencesInData(rawEntry.data, rawEntry.filePath, imageAssetMap);
@@ -306,7 +306,7 @@ function createGetEntry({
         console.warn(`Entry ${collection} → ${lookupId} was not found.`);
         return;
       }
-      const { default: imageAssetMap } = await import('./content-assets.BZIUxfkD.js');
+      const { default: imageAssetMap } = await import('./content-assets.DtiGeg8E.js');
       entry2.data = updateImageReferencesInData(entry2.data, entry2.filePath, imageAssetMap);
       if (entry2.legacyId) {
         return emulateLegacyEntry({ ...entry2, collection });
@@ -357,9 +357,9 @@ function createGetEntries(getEntry) {
 }
 const CONTENT_LAYER_IMAGE_REGEX = /__ASTRO_IMAGE_="([^"]+)"/g;
 async function updateImageReferencesInBody(html, fileName) {
-  const { default: imageAssetMap } = await import('./content-assets.BZIUxfkD.js');
+  const { default: imageAssetMap } = await import('./content-assets.DtiGeg8E.js');
   const imageObjects = /* @__PURE__ */ new Map();
-  const { getImage } = await import('./astro_assets.BA63ouGT.js').then(n => n._);
+  const { getImage } = await import('./astro_assets.CNOwAjSC.js').then(n => n._);
   for (const [_full, imagePath] of html.matchAll(CONTENT_LAYER_IMAGE_REGEX)) {
     try {
       const decodedImagePath = JSON.parse(imagePath.replaceAll("&#x22;", '"'));
