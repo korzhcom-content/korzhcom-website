@@ -1,17 +1,17 @@
 import { d as createAstro, c as createComponent, m as maybeRenderHead, b as addAttribute, a as renderTemplate, r as renderComponent } from './astro/server.ipE0o0jS.js';
 import 'piccolore';
-import { $ as $$PostCard } from './PostCard.CUTU_lrQ.js';
-import { $ as $$Promo, l as listPromo } from './Promo.fnbGKhNz.js';
+import { $ as $$PostCard } from './PostCard.C8pBaXdK.js';
+import { $ as $$Promo, l as listPromo } from './Promo.tSrVRtO0.js';
 import 'clsx';
-import { d as tagSlug, k as featuredTags, t as tagLabel } from './posts.DuAfjz1J.js';
-import { u as url } from './url.DlLzNL6P.js';
+import { e as tagSlug, n as featuredTags, u as url, t as tagLabel } from './posts.DV0UFbu2.js';
 
 const $$Astro$1 = createAstro("https://korzh.com");
 const $$Pager = createComponent(($$result, $$props, $$slots) => {
   const Astro2 = $$result.createAstro($$Astro$1, $$props, $$slots);
   Astro2.self = $$Pager;
   const { current, total, root } = Astro2.props;
-  const href = (n) => n === 1 ? root || "/" : `${root}/page/${n}`;
+  const r = root.replace(/\/$/, "");
+  const href = (n) => n === 1 ? `${r}/` : `${r}/page/${n}/`;
   const pages = Array.from({ length: total }, (_, i) => i + 1);
   return renderTemplate`${total > 1 && renderTemplate`${maybeRenderHead()}<nav class="pager" aria-label="Pages">${current > 1 && renderTemplate`<a${addAttribute(href(current - 1), "href")} rel="prev">← Newer</a>`}${pages.map((n) => n === current ? renderTemplate`<span aria-current="page">${n}</span>` : renderTemplate`<a${addAttribute(href(n), "href")}>${n}</a>`)}${current < total && renderTemplate`<a${addAttribute(href(current + 1), "href")} rel="next">Older →</a>`}</nav>`}`;
 }, "/home/runner/work/korzhcom-blog/korzhcom-blog/src/components/Pager.astro", void 0);

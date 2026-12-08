@@ -1,7 +1,7 @@
 import { d as createAstro, c as createComponent, m as maybeRenderHead, b as addAttribute, r as renderComponent, a as renderTemplate } from './astro/server.ipE0o0jS.js';
 import 'piccolore';
-import { $ as $$Image } from './astro_assets.nHiwpJQD.js';
-import { p as postUrl, l as tileClass, t as tagLabel, i as isoDate, f as formatDate, c as readingMinutes } from './posts.CQZj9HMV.js';
+import { $ as $$Image } from './astro_assets.DQI0PTub.js';
+import { p as postUrl, o as tileClass, t as tagLabel, i as isoDate, f as formatDate, c as readingMinutes } from './posts.DV0UFbu2.js';
 
 const $$Astro = createAstro("https://korzh.com");
 const $$PostCard = createComponent(($$result, $$props, $$slots) => {

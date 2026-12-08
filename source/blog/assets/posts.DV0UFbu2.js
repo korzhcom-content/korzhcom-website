@@ -7,6 +7,22 @@ import { A as AstroError, U as UnknownContentCollectionError, c as createCompone
 import 'piccolore';
 import * as devalue from 'devalue';
 
+const base = "/blog".replace(/\/$/, "");
+const isFile = (p) => /\.[a-z0-9]+$/i.test(p);
+function url(path = "/") {
+  const p = base + (path.startsWith("/") ? path : "/" + path);
+  if (/[?#]/.test(p) || isFile(p)) return p;
+  return (p.endsWith("/") ? p : p + "/").toLowerCase();
+}
+function absolute(path) {
+  if (path.startsWith("http")) return path;
+  const site = "https://korzh.com".replace(/\/$/, "");
+  return site + (path.startsWith("/") ? path : "/" + path);
+}
+function feedId(path) {
+  return absolute(path).replace(/\/$/, "");
+}
+
 const VALID_INPUT_FORMATS = [
   "jpeg",
   "jpg",
@@ -97,7 +113,7 @@ class ImmutableDataStore {
    */
   static async fromModule() {
     try {
-      const data = await import('./astro_data-layer-content.CjVxIg8n.js');
+      const data = await import('./astro_data-layer-content.B-2avCUC.js');
       if (data.default instanceof Map) {
         return ImmutableDataStore.fromMap(data.default);
       }
@@ -343,7 +359,7 @@ const CONTENT_LAYER_IMAGE_REGEX = /__ASTRO_IMAGE_="([^"]+)"/g;
 async function updateImageReferencesInBody(html, fileName) {
   const { default: imageAssetMap } = await import('./content-assets.T6mkEaeb.js');
   const imageObjects = /* @__PURE__ */ new Map();
-  const { getImage } = await import('./astro_assets.nHiwpJQD.js').then(n => n._);
+  const { getImage } = await import('./astro_assets.DQI0PTub.js').then(n => n._);
   for (const [_full, imagePath] of html.matchAll(CONTENT_LAYER_IMAGE_REGEX)) {
     try {
       const decodedImagePath = JSON.parse(imagePath.replaceAll("&#x22;", '"'));
@@ -612,7 +628,7 @@ async function getPosts() {
   return all.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 }
 function postUrl(post) {
-  return `${"/blog".replace(/\/$/, "")}/${post.id}`;
+  return url(`/${post.id}`);
 }
 function readingMinutes(post) {
   const words = (post.body || "").replace(/```[\s\S]*?```/g, (m) => m.split(/\s+/).slice(0, 40).join(" ")).split(/\s+/).filter(Boolean).length;
@@ -643,4 +659,4 @@ function pageCount(total) {
   return Math.max(1, Math.ceil(total / PAGE_SIZE));
 }
 
-export { DEFAULT_OUTPUT_FORMAT as D, PAGE_SIZE as P, VALID_SUPPORTED_FORMATS as V, getEntries as a, related as b, readingMinutes as c, tagSlug as d, getCollection as e, formatDate as f, getPosts as g, allTags as h, isoDate as i, pageCount as j, featuredTags as k, tileClass as l, DEFAULT_HASH_PROPS as m, postUrl as p, renderEntry as r, tagLabel as t };
+export { DEFAULT_OUTPUT_FORMAT as D, PAGE_SIZE as P, VALID_SUPPORTED_FORMATS as V, getEntries as a, related as b, readingMinutes as c, absolute as d, tagSlug as e, formatDate as f, getPosts as g, getCollection as h, isoDate as i, feedId as j, base as k, allTags as l, pageCount as m, featuredTags as n, tileClass as o, postUrl as p, DEFAULT_HASH_PROPS as q, renderEntry as r, tagLabel as t, url as u };
