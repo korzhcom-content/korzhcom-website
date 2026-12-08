@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# The site's own pages; the blog is a separate Netlify site served at /blog and has its own.
+Sitemap: https://korzh.com/sitemap.xml
+Sitemap: https://korzh.com/blog/sitemap.xml

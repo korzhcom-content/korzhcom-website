@@ -7,12 +7,8 @@
 # (this file used to set 7 days on everything) keeps visitors on an old page, or on a
 # page whose CSS a deploy has renamed, for days.
 
-# The blog's CSS, scripts and images: Astro puts a content hash in every name, so a
-# changed file gets a new URL and the old one can be kept for good.
-[[headers]]
-  for = "/blog/assets/*"
-  [headers.values]
-    cache-control = "public, max-age=31536000, immutable"
+# The blog (/blog/*) is proxied to its own Netlify site, whose netlify.toml sets its cache
+# headers (repository korzhcom-content/korzhcom-blog).
 
 # The website's images rarely change; a week, as before.
 [[headers]]

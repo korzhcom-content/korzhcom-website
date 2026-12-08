@@ -32,7 +32,7 @@ The Jekyll layout (`source/_layouts/default.html`) loads `/assets/metro/metro.{c
 ### Pages and routing
 
 - Top-level product pages live as `.html` files under `source/` (e.g. `easyquery.html`, `localizer.html`, `metroui.html`, `easy-report-starter-kit.html`, plus directories like `data-model-editor/`, `simple-query/`, `easyquery/`, `localizer/`).
-- `source/blog/` holds the blog (already-generated HTML, not Markdown posts).
+- The blog is **not in this repo**: it is its own Netlify site (`korzh-blog.netlify.app`, repository `korzhcom-content/korzhcom-blog`), and `/blog/*` is **rewritten (200!)** to it in `source/_redirects`. Redirects for old blog URLs stay here, above that rule. `source/robots.txt` lists the blog's own sitemap next to the site's.
 - **`source/_redirects` is the Netlify redirects/rewrites file** and is the single source of truth for URL routing. It is preserved into `_site` via the `include:` list in `_config.yml`. The EasyQuery.NET, EasyQuery.JS and ERSK docs live on **docs.korzh.com** (repository `korzhcom-content/docs-hub`): `/easyquery/docs/*`, `/easyquery/javascript/docs/*` and `/easy-report-starter-kit/docs/*` **301** there (`/easyquery-net/`, `/easyquery-js/`, `/ersk/`), and the older rules that pointed into the docs go straight to the final docs.korzh.com URL. `/localizer/docs/*` is still **rewritten (200!)** to `localizer-docs-astro.netlify.app`. None of the docs are in this repo. `/api/*`, `/account/*`, `/download/*`, etc. similarly proxy to other Korzh subdomains.
 
 ### Shared UI partials
