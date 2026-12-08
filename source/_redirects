@@ -185,6 +185,9 @@
 /blogs	/blog/:splat
 /blog/tag/*         /blog/tags/:splat
 /blog/dependency-Injection-explanation-in-simple-words	/blog/dependency-injection-explanation-in-simple-words
+# The blog is its own Netlify site (repository korzhcom-content/korzhcom-blog), served here at /blog.
+# Keep this after the /blog redirects above: the first matching rule wins.
+/blog/*                             https://korzh-blog.netlify.app/blog/:splat  200!
 
 
 /orderform*			https://account.korzh.com/orderform:splat
@@ -233,5 +236,4 @@
 /demo/*				https://demo.korzh.com/:splat
 /admin/*			https://admin.korzh.com/:splat
 /api/*              https://account.korzh.com/api/:splat    200!
-/blog/tag/*         /blog/tags:splat
 
