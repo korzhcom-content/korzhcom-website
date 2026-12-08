@@ -46,25 +46,25 @@
 /easyquery/docs/tutorials/building-dynamic-queries-with-easyquery-and-entity-framework	https://docs.korzh.com/easyquery-net/getting-started/asp-net-core/dynamic-queries-ui-aspnet-core-entity-framework
 /easyquery/docs/javascript/javascript-query-builder-with-nodejs	https://docs.korzh.com/easyquery-js/getting-started/javascript-query-builder-with-nodejs
 /easyquery/usecase/easyquery-entity-framework-entity-SQL	https://docs.korzh.com/easyquery-net/getting-started/asp-net-core/dynamic-queries-ui-aspnet-core-entity-framework
+/easyquery/changelog-js	https://docs.korzh.com/easyquery-js/changelog
 /easyquery/changelog-*	https://docs.korzh.com/easyquery-net/release-notes/changelog
 /easyquery/docs/getting-started/version-5-x	https://docs.korzh.com/easyquery-net/getting-started/asp-net-core
 /easyquery/docs/javascript/query-builder-php	https://docs.korzh.com/easyquery-js/getting-started/query-builder-php
 /easyquery/docs/developer-guide*	https://docs.korzh.com/easyquery-net/fundamentals/:splat
 /easyquery/docs/use-cases/building-dynamic-queries-with-easyquery-and-entity-framework	https://docs.korzh.com/easyquery-net/getting-started/asp-net-core/dynamic-queries-ui-aspnet-core-entity-framework
-/easyquery/changelog-js	https://docs.korzh.com/easyquery-js/changelog
 /easyquery/docs/how-to/add-virtual-attribute-in-model	https://docs.korzh.com/easyquery-net/tutorials/add-virtual-attribute-in-model
 /easyquery/docs/getting-started/new-data-model	https://docs.korzh.com/easyquery-net/tutorials/working-with-data-model
 /easyquery/docs/getting-started/asp-net-mvc	https://docs.korzh.com/easyquery-net/getting-started/asp-net-4-mvc-or-webforms
 /easyquery/LICENSE.txt	/easyquery/eula.txt
 /easyquery/docs/common-queries/gridview-filtering-with-easyquery-aspnet-webforms	https://docs.korzh.com/easyquery-net/tutorials/version-3-x-tutorials/gridview-filtering-with-easyquery-aspnet-webforms
-/easyquery/docs/javascript*	https://docs.korzh.com/easyquery-js/getting-started/:splat
 /easyquery/docs/javascript-query-builder-php	https://docs.korzh.com/easyquery-js/getting-started/query-builder-php
+/easyquery/docs/javascript*	https://docs.korzh.com/easyquery-js/getting-started/:splat
 /easyquery/docs/how-to/add-columns-by-code	https://docs.korzh.com/easyquery-net/how-to/add-columns-conditions-with-code
 /easyquery/javascript/docs/getting-started	https://docs.korzh.com/easyquery-js/introduction
 /easyquery/javascript/docs/api-reference	https://docs.korzh.com/easyquery-js/api/
+/easyquery/docs/common-queries/sub-query	https://docs.korzh.com/easyquery-net/tutorials/common-sql-queries/query-with-a-subquery
 /easyquery/docs/common-queries/*	https://docs.korzh.com/easyquery-net/tutorials/:splat
 /easyquery/docs/tutorials/net-core-version-5-x	https://docs.korzh.com/easyquery-net/how-to/version-5-x
-/easyquery/docs/common-queries/sub-query	https://docs.korzh.com/easyquery-net/tutorials/common-sql-queries/query-with-a-subquery
 /easyquery/docs/use-cases	https://docs.korzh.com/easyquery-net/how-to
 /get-start p=dme install=:install   /data-model-editor/get-start?install=:install
 /get-start p=sq install=:install   /simple-query/get-start?install=:install
