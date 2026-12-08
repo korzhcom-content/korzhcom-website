@@ -1,7 +1,7 @@
 import { d as createAstro, c as createComponent, m as maybeRenderHead, b as addAttribute, a as renderTemplate } from './astro/server.ipE0o0jS.js';
 import 'piccolore';
 import 'clsx';
-import { u as url } from './posts.DV0UFbu2.js';
+import { u as url } from './posts.CZ90Sv2B.js';
 
 // Product promos. Plain JS so the rehype plugin (inline promo in the article) and the
 // Astro components read the same data. Every link gets UTM tags from promoUrl().

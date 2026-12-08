@@ -1,9 +1,9 @@
 import { d as createAstro, c as createComponent, m as maybeRenderHead, b as addAttribute, a as renderTemplate, r as renderComponent } from './astro/server.ipE0o0jS.js';
 import 'piccolore';
-import { $ as $$PostCard } from './PostCard.C8pBaXdK.js';
-import { $ as $$Promo, l as listPromo } from './Promo.tSrVRtO0.js';
+import { $ as $$PostCard } from './PostCard.BELWm0W8.js';
+import { $ as $$Promo, l as listPromo } from './Promo.D1eM_a9C.js';
 import 'clsx';
-import { e as tagSlug, n as featuredTags, u as url, t as tagLabel } from './posts.DV0UFbu2.js';
+import { e as tagSlug, n as featuredTags, u as url, t as tagLabel } from './posts.CZ90Sv2B.js';
 
 const $$Astro$1 = createAstro("https://korzh.com");
 const $$Pager = createComponent(($$result, $$props, $$slots) => {

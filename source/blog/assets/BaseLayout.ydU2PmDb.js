@@ -2,7 +2,7 @@ import { d as createAstro, c as createComponent, a as renderTemplate, e as defin
 import 'piccolore';
 /* empty css                        */
 import 'clsx';
-import { u as url, d as absolute } from './posts.DV0UFbu2.js';
+import { u as url, d as absolute } from './posts.CZ90Sv2B.js';
 
 var __freeze$1 = Object.freeze;
 var __defProp$1 = Object.defineProperty;
