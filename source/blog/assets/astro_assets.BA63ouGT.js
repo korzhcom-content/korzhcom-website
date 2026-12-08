@@ -1,7 +1,7 @@
 import { joinPaths, isRemotePath } from '@astrojs/internal-helpers/path';
 import { isRemoteAllowed } from '@astrojs/internal-helpers/remote';
 import { A as AstroError, E as ExpectedImage, L as LocalImageUsedWrongly, n as MissingImageDimension, o as UnsupportedImageFormat, I as IncompatibleDescriptorOptions, p as UnsupportedImageConversion, t as toStyleString, q as NoImageMetadata, s as FailedToFetchRemoteImageDimensions, v as RemoteImageNotAllowed, w as ExpectedImageOptions, x as ExpectedNotESMImage, y as InvalidImageService, d as createAstro, c as createComponent, z as ImageMissingAlt, m as maybeRenderHead, b as addAttribute, B as spreadAttributes, a as renderTemplate, C as ExperimentalFontsNotEnabled, D as FontFamilyNotFound, u as unescapeHTML } from './astro/server.ipE0o0jS.js';
-import { D as DEFAULT_OUTPUT_FORMAT, V as VALID_SUPPORTED_FORMATS, m as DEFAULT_HASH_PROPS } from './posts.DuAfjz1J.js';
+import { D as DEFAULT_OUTPUT_FORMAT, V as VALID_SUPPORTED_FORMATS, q as DEFAULT_HASH_PROPS } from './posts.CZ90Sv2B.js';
 import * as mime from 'mrmime';
 import 'clsx';
 import 'piccolore';
@@ -1441,7 +1441,7 @@ async function getConfiguredImageService() {
   if (!globalThis?.astroAsset?.imageService) {
     const { default: service } = await import(
       // @ts-expect-error
-      './sharp.BtR4TPak.js'
+      './sharp.f9r9ha1d.js'
     ).catch((e) => {
       const error = new AstroError(InvalidImageService);
       error.cause = e;
