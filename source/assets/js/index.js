@@ -373,12 +373,12 @@ document.addEventListener("DOMContentLoaded", () => {
                 </a>
             </div>
             <div class="mt-2 text-left">
-                <a href="https://korzh.com/easyquery/docs/getting-started/from-sample-to-your-own-project" target="_blank" class="fg-primary">
+                <a href="https://docs.korzh.com/easyquery-net/getting-started/from-sample-to-your-own-project" target="_blank" class="fg-primary">
                     <span class="mif-books pr-2"></span> Getting started with the sample
                 </a>
             </div>
             <div class="mt-2 text-left">
-                <a href="https://korzh.com/easyquery/docs/getting-started" target="_blank" class="fg-primary">
+                <a href="https://docs.korzh.com/easyquery-net/getting-started" target="_blank" class="fg-primary">
                     <span class="mif-books pr-2"></span> EasyQuery documentation
                 </a>
             </div>
@@ -400,12 +400,12 @@ document.addEventListener("DOMContentLoaded", () => {
                 <span id="trial-thanks-notify" style="display: none;">We'll let you know at <b id="trial-thanks-email"></b> when there is one.</span>
             </div>
             <div class="mt-2 text-left">
-                <a href="https://korzh.com/easyquery/docs/getting-started" target="_blank" class="fg-primary">
+                <a href="https://docs.korzh.com/easyquery-net/getting-started" target="_blank" class="fg-primary">
                     <span class="mif-books pr-2"></span> EasyQuery documentation
                 </a>
             </div>
             <div class="mt-2 text-left">
-                <a href="https://korzh.com/easyquery/javascript/docs" target="_blank" class="fg-primary">
+                <a href="https://docs.korzh.com/easyquery-js/" target="_blank" class="fg-primary">
                     <span class="mif-books pr-2"></span> EasyQuery.JS documentation
                 </a>
             </div>
@@ -639,7 +639,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     async function submitERSKData(email, recaptchaToken, downloadUrl) {
-        const nextUrl = "https://korzh.com/easy-report-starter-kit/docs/setup-first-launch";
+        const nextUrl = "https://docs.korzh.com/ersk/setup-first-launch";
         const apiAuthoring = "https://account.korzh.com/api/account/register";
 
         const erskData = {
