@@ -185,6 +185,9 @@
 /blogs	/blog/:splat
 /blog/tag/*         /blog/tags/:splat
 /blog/dependency-Injection-explanation-in-simple-words	/blog/dependency-injection-explanation-in-simple-words
+# The 2018 Welcome post was retired in 2026-12 (korzhcom-blog Phase 5).
+/blog/Welcome	/blog/
+/blog/welcome	/blog/
 # The blog is its own Netlify site (repository korzhcom-content/korzhcom-blog), served here at /blog.
 # Keep this after the /blog redirects above: the first matching rule wins.
 /blog/*                             https://korzh-blog.netlify.app/blog/:splat  200!
