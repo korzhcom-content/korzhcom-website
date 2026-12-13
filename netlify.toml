@@ -15,3 +15,17 @@
   for = "/assets/images/*"
   [headers.values]
     cache-control = "public, max-age=604800"
+
+# /sitemap.xml lists every published .html page except these: the error page, the post-purchase page
+# (both noindex) and the discontinued products. The plugin is also installed in the Netlify UI, which
+# can't hold inputs; this entry takes precedence.
+[[plugins]]
+  package = "@netlify/plugin-sitemap"
+  [plugins.inputs]
+    exclude = [
+      "**/404.html",
+      "**/thankyou.html",
+      "**/clarity.html",
+      "**/crammer.html",
+      "**/newspiper.html",
+    ]
