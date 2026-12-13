@@ -58,7 +58,7 @@
 /easyquery/LICENSE.txt	/easyquery/eula.txt
 /easyquery/docs/common-queries/gridview-filtering-with-easyquery-aspnet-webforms	https://docs.korzh.com/easyquery-net/tutorials/version-3-x-tutorials/gridview-filtering-with-easyquery-aspnet-webforms
 /easyquery/docs/javascript-query-builder-php	https://docs.korzh.com/easyquery-js/easyquery-web-service-api
-/easyquery/docs/javascript*	https://docs.korzh.com/easyquery-js/getting-started/:splat
+/easyquery/docs/javascript*	https://docs.korzh.com/easyquery-js/introduction
 /easyquery/docs/how-to/add-columns-by-code	https://docs.korzh.com/easyquery-net/how-to/add-columns-conditions-with-code
 /easyquery/javascript/docs/getting-started	https://docs.korzh.com/easyquery-js/introduction
 /easyquery/javascript/docs/api-reference	https://docs.korzh.com/easyquery-js/api/
@@ -220,7 +220,7 @@
 /easyquery/javascript/docs/*        https://docs.korzh.com/easyquery-js/:splat  301!
 /easy-report-starter-kit/docs       https://docs.korzh.com/ersk/  301!
 /easy-report-starter-kit/docs/*     https://docs.korzh.com/ersk/:splat  301!
-/metroui/docs/*						https://metroui.org.ua/intro.html
+/metroui/docs/*						https://v5.metroui.org.ua/
 /localizer/docs                     /localizer/docs/getting-started/overview  302!
 /localizer/docs/*                   https://localizer-docs-astro.netlify.app/localizer/docs/:splat/  200!
 #/_loc_astro/*                       https://localizer-docs-astro.netlify.app/_loc_astro/:splat  200!

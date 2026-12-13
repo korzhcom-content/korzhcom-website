@@ -1,6 +1,8 @@
 User-agent: *
 Allow: /
 
-# The site's own pages; the blog is a separate Netlify site served at /blog and has its own.
+# The site's own pages; the blog and the Localizer docs are separate Netlify sites, served at /blog and
+# /localizer/docs, and have their own.
 Sitemap: https://korzh.com/sitemap.xml
 Sitemap: https://korzh.com/blog/sitemap.xml
+Sitemap: https://korzh.com/localizer/docs/sitemap-index.xml
