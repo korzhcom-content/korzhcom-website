@@ -164,8 +164,7 @@ footer {
     }
 }
 
-.hero-section,
-.metroui-hero {
+.hero-section {
     background:
         url(../images/ViewsBackground_Left_Narrow.svg) left center / contain no-repeat scroll padding-box border-box,
         url(../images/ViewsBackground_Right_Narrow.svg) right center / contain no-repeat scroll padding-box border-box,
@@ -178,10 +177,6 @@ footer {
     img {
         /*background-color: #fff;*/
     }
-}
-
-.metroui-hero {
-    padding: 0;
 }
 
 .smaller-text {
@@ -248,35 +243,9 @@ footer {
     color: rgb(255, 255, 255);
 }
 
-.metroui-color {
-    background: linear-gradient(60deg, rgb(82, 67, 170), rgb(70, 140, 255)) 0% 0% / auto repeat scroll padding-box border-box rgb(82, 67, 170);
-    background-blend-mode: normal, normal;
-    color: rgb(255, 255, 255);
-}
-
 .easy-report-images {
     img {
         border: 1px solid #efefef;
-    }
-}
-
-.metro-in-action {
-    .work-box {
-        height: 280px;
-        overflow: hidden;
-        border: 1px solid #efefef;
-        margin: 4px;
-    }
-}
-
-.metroui-screens {
-    background-color: rgb(123, 171, 255);
-    padding: 40px 0;
-    color: #ffffff;
-
-    .img-wrap {
-        height: 160px;
-        overflow: hidden;
     }
 }
 
