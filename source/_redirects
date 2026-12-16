@@ -28,6 +28,11 @@
 /easyquery/javascript	/easyquery/spa	301
 /easyquery/javascript.html	/easyquery/spa	301
 
+# The Metro UI page was removed (2026-12): every old /metroui URL, docs included, goes to the library's own site.
+/metroui	https://metroui.org.ua/	301!
+/metroui.html	https://metroui.org.ua/	301!
+/metroui/*	https://metroui.org.ua/	301!
+
 /ersk*	/easy-report-starter-kit/:splat
 
 /easyquery/release-notes*	https://docs.korzh.com/easyquery-net/release-notes/:splat
@@ -220,7 +225,6 @@
 /easyquery/javascript/docs/*        https://docs.korzh.com/easyquery-js/:splat  301!
 /easy-report-starter-kit/docs       https://docs.korzh.com/ersk/  301!
 /easy-report-starter-kit/docs/*     https://docs.korzh.com/ersk/:splat  301!
-/metroui/docs/*						https://v5.metroui.org.ua/
 /localizer/docs                     /localizer/docs/getting-started/overview  302!
 /localizer/docs/*                   https://localizer-docs-astro.netlify.app/localizer/docs/:splat/  200!
 #/_loc_astro/*                       https://localizer-docs-astro.netlify.app/_loc_astro/:splat  200!
