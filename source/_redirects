@@ -190,6 +190,9 @@
 /blogs	/blog/:splat
 /blog/tag/*         /blog/tags/:splat
 /blog/dependency-Injection-explanation-in-simple-words	/blog/dependency-injection-explanation-in-simple-words
+/blog/asp-net-core-project-structure-explained-part1	/blog/asp-net-core-project-structure-explained-part-1/
+/blog/asp-net-core-project-structure-explained-part-1/asp-net-core-project-structure-explained-part2	/blog/asp-net-core-project-structure-explained-part2/
+/blog/tags/asp-net-core-default-project-structure-explained-part-1	/blog/asp-net-core-project-structure-explained-part-1/
 # The blog is its own Netlify site (repository korzhcom-content/korzhcom-blog), served here at /blog.
 # Keep this after the /blog redirects above: the first matching rule wins.
 /blog/*                             https://korzh-blog.netlify.app/blog/:splat  200!
